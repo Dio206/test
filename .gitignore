@@ -1,0 +1,16 @@
+# Файлы сборки и кэш
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Настройки IDE
+.idea/
+.vscode/
+*.iml
+
+# Логи и прочее
+*.log
+doc/api/
